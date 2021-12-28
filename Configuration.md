@@ -1,0 +1,1 @@
+Information about how to configure the plugin and what the different files are for.
