@@ -1,0 +1,1 @@
+Info on how to implement this plugin into your own plugin and what the methods available do.
